@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: rgba(107, 42, 96, 0.685);">
+
+<div class="player">
+
+    <h2>🎵 Music Player</h2>
+
+    <img src="album_1779792757_8033.jpg" id="cover">
+
+    <h3 id="title">Song</h3>
+    <p id="artist">Artist Name</p>
+
+    <audio id="audio"></audio>
+
+    <div class="time">
+        <span id="current">0:00</span>
+        <input type="range" id="progress" value="0">
+        <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+        <button onclick="prevSong()">⏮</button>
+        <button onclick="playPause()" id="play">▶</button>
+        <button onclick="nextSong()">⏭</button>
+    </div>
+
+    <div class="volume">
+        🔊
+        <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+    </div>
+
+    <h4>Playlist</h4>
+
+    <ul id="playlist"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
